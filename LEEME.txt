@@ -1,5 +1,11 @@
-PROJECT PRIME — versión inicial gratuita
-1. Descomprime el ZIP. En Windows abre index.html con Edge o Chrome para probar.
-2. Para usarlo en iPhone como app web, publica esta carpeta en un alojamiento estático HTTPS gratuito (por ejemplo GitHub Pages, con repositorio público y sin datos personales). No subas las copias JSON de tus datos.
-3. Abre la dirección publicada en Safari, pulsa Compartir > Añadir a pantalla de inicio. Los registros se guardan en el navegador/dispositivo; exporta copias desde Mi vida.
-4. No requiere API, cuenta de pago, ni servidor de datos. La publicación nativa en App Store no está incluida. El entrenador usa reglas, no IA generativa.
+PROJECT PRIME 6.2
+Antes de actualizar, pulsa la flecha de descarga de la versión anterior y guarda el JSON.
+Publica el contenido de la carpeta web en el mismo alojamiento HTTPS y ruta de la versión anterior. Abre esa dirección en Safari. Para instalar desde cero usa Compartir > Añadir a pantalla de inicio. Al cambiar de dirección o navegador, importa el JSON en Progreso. Importar sustituye los datos de ese navegador. No borres la anterior hasta comprobar tu historial. Los registros son locales. No hay sincronización entre dispositivos.
+
+En Inicio elige la duración y pulsa Empezar. Puedes elegir otro bloque o cambiar de variante en cada desplegable. La primera rotación empieza en Push, ajustable antes de empezar. Dos series en cada uno de los tres primeros bloques y pulsar Terminar hacen avanzar la rotación. Si guardas antes queda parcial. Puedes reabrir el mismo día. Las series guardadas quedan en Progreso. Solo hay una sesión flexible por día. Si dejas una sin cerrar, conserva las series pero la rotación no avanza.
+Al completar las tres bases de lunes a domingo se proponen Upper y después Lower. Puedes saltarlas. El lunes se reinician los extras. El modo clásico de Progreso mantiene sus propios planes y no hace avanzar la rotación flexible.
+
+Sala permite buscar, elegir preferidos y ocultar material para futuras sesiones. La galería oficial de https://www.dreamfit.es/centros/vallecas muestra familias de equipos. No publica un censo. Los ejercicios son propuestas, no una confirmación de modelos, accesorios o unidades. El CSV se puede abrir en Excel. Las fotos externas de técnica de Free Exercise DB y de la sede necesitan Internet. El núcleo se guarda sin conexión tras la primera carga HTTPS y activación del servicio.
+En Comidas registra una o varias veces al día y pulsa un número para guardar. Las sugerencias se basan en el tramo con más registros de 4 o 5 durante siete días. No diagnostican la causa del hambre. Si el aumento es persistente o inexplicable, consúltalo en atención primaria.
+
+6.2 • En Comidas elige Hoy o Mañana para planificar. Por defecto comerás en casa y tendrás equipo los lunes, miércoles y jueves. Puedes cambiarlo a diario. El registro de hambre siempre se guarda para hoy. En Progreso introduce el sueño total como horas y minutos (05:45). El balance usa los días con datos, incluidos los de las versiones anteriores. No se han rellenado pesos ni sesiones de ejemplo.
